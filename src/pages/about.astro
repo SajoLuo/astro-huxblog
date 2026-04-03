@@ -1,0 +1,20 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import Giscus from '../components/Giscus.astro';
+import { siteConfig } from '../config';
+---
+
+<PageLayout title="About" subtitle="About Me" headerImg={siteConfig.headerImg}>
+  <div class="prose max-w-none">
+    <p>Hi, I'm <strong>{siteConfig.author}</strong>.</p>
+
+    <p>Welcome to my blog. This is where I write about things that interest me.</p>
+
+    <p>
+      You can find me on <a href={`https://github.com/${siteConfig.social.github}`}>GitHub</a>.
+      Feel free to reach out at <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.
+    </p>
+  </div>
+
+  <Giscus />
+</PageLayout>
